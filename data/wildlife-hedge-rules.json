@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "jurisdiction": "England and Wales (focused on Chester, Cheshire, the Wirral, Flintshire and Wrexham)",
+  "lastReviewed": "2026-12-29",
+  "disclaimer": "Practical homeowner and landlord reference compiled from published UK legislation and horticultural guidance. Always check your local council register before cutting protected trees or hedges.",
+  "statutoryRules": {
+    "wildBirds": {
+      "legislation": "Wildlife and Countryside Act 1981 (Section 1)",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1981/69/section/1",
+      "peakNestingMonths": [3, 4, 5, 6, 7, 8],
+      "ruleSummary": "It is an offence to intentionally take, damage or destroy the nest of any wild bird while it is in use or being built. Active nests are protected throughout the year, with peak nesting activity in the UK between March and August.",
+      "practicalCheck": "Inspect hedges and shrubs thoroughly before any trim. Delay heavy cut-backs until after August where possible, and stop immediately if an active nest is found.",
+      "rspbGuidanceUrl": "https://www.rspb.org.uk/birds-and-wildlife/advice/gardening-for-wildlife/plants-for-wildlife/garden-hedges/hedge-law/"
+    },
+    "treeProtectionEngland": {
+      "legislation": "Town and Country Planning Act 1990 (Tree Preservation Orders and Conservation Areas)",
+      "sourceUrl": "https://www.gov.uk/guidance/tree-preservation-orders-and-trees-in-conservation-areas",
+      "conservationNoticeWeeks": 6,
+      "ruleSummary": "Protected trees covered by a Tree Preservation Order (TPO) require written council consent before pruning or felling. Most trees above 75mm stem diameter (at 1.5m height) inside an English conservation area require six weeks' written notice to the local planning authority."
+    },
+    "treeProtectionWales": {
+      "legislation": "Planning (Wales) and Town and Country Planning (Trees) guidance",
+      "sourceUrl": "https://www.gov.wales/planning-permission-trees-and-hedges",
+      "conservationNoticeWeeks": 6,
+      "ruleSummary": "In Wales (including Flintshire and Wrexham), TPO trees require council consent and trees in conservation areas require six weeks' written notice before work starts."
+    }
+  },
+  "localCouncils": [
+    {
+      "authority": "Cheshire West and Chester Council",
+      "coverage": "Chester, Ellesmere Port, Northwich, Winsford, Frodsham, Neston, Tarporley",
+      "tpoPortal": "https://www.cheshirewestandchester.gov.uk/residents/planning-and-building-control/trees-and-hedges"
+    },
+    {
+      "authority": "Wirral Council",
+      "coverage": "Birkenhead, Wallasey, Heswall, West Kirby, Bebington, Wirral peninsula",
+      "tpoPortal": "https://www.wirral.gov.uk/planning-and-building/built-conservation/trees"
+    },
+    {
+      "authority": "Flintshire County Council",
+      "coverage": "Mold, Buckley, Flint, Deeside, Connah's Quay, Hawarden",
+      "tpoPortal": "https://www.flintshire.gov.uk/en/Resident/Planning/Trees-and-hedges.aspx"
+    },
+    {
+      "authority": "Wrexham County Borough Council",
+      "coverage": "Wrexham and surrounding border villages",
+      "tpoPortal": "https://www.wrexham.gov.uk/service/trees-and-hedges"
+    }
+  ],
+  "hedgeSpecies": [
+    {
+      "species": "Privet (Ligustrum)",
+      "bestTrimMonths": [5, 6, 7, 8, 9],
+      "hardCutbackMonths": [2, 3, 9, 10],
+      "notes": "Fast growing; two to three light trims during the growing season keep faces crisp once checked for active nests. Avoid hard cuts in late autumn frosts."
+    },
+    {
+      "species": "Cherry Laurel (Prunus laurocerasus)",
+      "bestTrimMonths": [4, 5, 8, 9],
+      "hardCutbackMonths": [3, 4],
+      "notes": "Large leaves shred if cut roughly; secateurs or sharp blades give a tidier finish. Hard height reductions recover well in spring after checking for nests."
+    },
+    {
+      "species": "Leylandii & Conifers (Cupressus x leylandii)",
+      "bestTrimMonths": [4, 5, 6, 7, 8],
+      "hardCutbackMonths": [],
+      "notes": "Cut only into green foliage up to late August. Conifers rarely regrow from bare brown wood, so keep widths in check regularly rather than cutting back into old wood."
+    },
+    {
+      "species": "Hawthorn & Native Mixed Hedgerows",
+      "bestTrimMonths": [9, 10, 11, 1, 2],
+      "hardCutbackMonths": [11, 12, 1, 2],
+      "notes": "High wildlife value; avoid cutting between March and August to protect nesting birds, and consider leaving berries for winter birds where practical."
+    },
+    {
+      "species": "Beech & Hornbeam (Fagus / Carpinus)",
+      "bestTrimMonths": [8, 9],
+      "hardCutbackMonths": [11, 12, 1, 2],
+      "notes": "A late-August or early-September trim encourages crisp winter leaf retention for screening across Cheshire and North Wales gardens."
+    },
+    {
+      "species": "Yew (Taxus baccata)",
+      "bestTrimMonths": [8, 9],
+      "hardCutbackMonths": [3, 4],
+      "notes": "One formal cut in late summer keeps dense shape; all clippings must be cleared promptly as yew foliage is toxic to livestock and pets."
+    }
+  ]
+}

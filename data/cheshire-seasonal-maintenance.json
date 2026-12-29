@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "region": "Chester, Cheshire, the Wirral and North Wales border (Flintshire & Wrexham)",
+  "lastReviewed": "2026-12-29",
+  "seasons": [
+    {
+      "id": "spring",
+      "name": "Spring",
+      "months": [3, 4, 5],
+      "wildlifeAlert": "Bird-nesting season begins in March (Wildlife & Countryside Act 1981). Check every hedge and shrub for active nests before trimming.",
+      "priorities": [
+        "Clear winter debris, moss and silt from gutters and downpipes after winter storms",
+        "Inspect roof tiles, ridge mortar and flashing from ground level for slipped tiles or weather damage",
+        "Resume routine mowing, border edging and physical or authorised weed control on paths and driveways",
+        "Pressure wash algae and winter moss from driveways, patios and cobbles; inspect paving joints for repointing once frost risk clears",
+        "Check wooden fence posts and panels for winter rot or wind damage before coating sound timber in dry spells"
+      ]
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "months": [6, 7, 8],
+      "wildlifeAlert": "Peak nesting period continues through August. Avoid heavy hedge reductions; inspect thoroughly before light shaping trims.",
+      "priorities": [
+        "Keep grass, borders and fast-growing privet or conifer hedges neatly trimmed (strictly after checking for active nests)",
+        "Keep conifer trimming to green growth before the end of August",
+        "Wash pollen, bird mess and dust from solar panels using pure water from the ground",
+        "Repoint open patio or cobbled driveway joints and paint or treat sound timber fencing in dry weather",
+        "Trim overgrown brambles and self-seeded scrub before paths or side access become blocked"
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "months": [9, 10, 11],
+      "wildlifeAlert": "Main bird-nesting season ends after August, though active late nests must still be left undisturbed.",
+      "priorities": [
+        "Schedule autumn gutter and downpipe clearance once nearby deciduous trees shed leaves, preventing winter overflow and damp",
+        "Carry out formal trims on beech, hornbeam and yew hedges and clear fallen leaves from lawns and gullies",
+        "Clear moss and tree needles accumulating on lower roof slopes and around rooflights",
+        "Plan overgrown garden clearances and pre-winter tidy-ups while ground remains workable",
+        "Check fence brackets, latches and minor roof flashings ahead of winter winds"
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "months": [12, 1, 2],
+      "wildlifeAlert": "Dormant period for deciduous hedges and fruit trees (subject to TPO/conservation checks and avoiding hard frosts).",
+      "priorities": [
+        "Clear blocked gutters and overflowing downpipes after heavy winter rain or wind-blown debris",
+        "Repair slipped or cracked roof tiles, loose ridge tiles and small leaks promptly",
+        "Repair storm-damaged fence panels and posts",
+        "Plan dormant pruning for apple trees and deciduous garden trees (checking Cheshire West, Wirral, Flintshire or Wrexham TPO registers first)",
+        "Clear dense dormant brambles and overgrown plots before spring growth returns"
+      ]
+    }
+  ]
+}
