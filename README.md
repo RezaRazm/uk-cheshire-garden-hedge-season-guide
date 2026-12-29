@@ -84,10 +84,9 @@ The checklists above pair with transparent, photo-led UK cost guides and real do
 
 ---
 
-## 5. Companion Open-Data Deposits & Methodology Workspaces
+## 5. Companion Open-Data Deposit
 
 - **Figshare Permanent Archival Deposit (DOI):** [doi.org/10.6084/m9.figshare.35510809](https://doi.org/10.6084/m9.figshare.35510809) ([Dataset page](https://figshare.com/articles/dataset/UK_and_Cheshire_Hedge-Cutting_and_Bird-Nesting_Season_Legal_Reference_Dataset_Wildlife_Countryside_Act_1981_/35510809))
-- **protocols.io Open-Methodology Workspace:** [UK and Cheshire Hedge-Cutting and Bird-Nesting Season Reference](https://www.protocols.io/workspaces/uk-cheshire-hedge-nesting-season-reference/about)
 
 ---
 
