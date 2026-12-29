@@ -84,9 +84,10 @@ The checklists above pair with transparent, photo-led UK cost guides and real do
 
 ---
 
-## 5. Companion Open-Data Deposit
+## 5. Companion Open-Data Deposit & Interactive Visualization
 
 - **Figshare Permanent Archival Deposit (DOI):** [doi.org/10.6084/m9.figshare.35510809](https://doi.org/10.6084/m9.figshare.35510809) ([Dataset page](https://figshare.com/articles/dataset/UK_and_Cheshire_Hedge-Cutting_and_Bird-Nesting_Season_Legal_Reference_Dataset_Wildlife_Countryside_Act_1981_/35510809))
+- **Salesforce Tableau Public Interactive Calendar:** [UK & Cheshire Hedge-Cutting & Bird-Nesting Calendar 2026](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/UKandCheshireHedge-CuttingandBird-NestingSeasonLegalCalendar2026/Sheet1)
 
 ---
 
