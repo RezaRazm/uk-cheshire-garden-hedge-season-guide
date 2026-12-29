@@ -1,0 +1,60 @@
+{
+  "title": "UK & Cheshire Seasonal Garden, Hedge & Property Maintenance Reference (2027)",
+  "description": "Open-source UK homeowner and landlord dataset and zero-dependency Node.js CLI covering Section 1 of the Wildlife and Countryside Act 1981 (March-August peak bird-nesting hedge rules), England and Wales Tree Preservation Order (TPO) and Conservation Area council portals (Cheshire West and Chester, Wirral, Flintshire, Wrexham), species-level hedge trimming windows, and a four-season exterior property maintenance calendar. Compiled by Chester Property & Garden Maintenance (Co. No. 17143247).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Dockerill, Martin",
+      "affiliation": "Chester Property & Garden Maintenance"
+    },
+    {
+      "name": "Razm, Reza",
+      "affiliation": "Chester Property & Garden Maintenance"
+    }
+  ],
+  "keywords": [
+    "UK Wildlife and Countryside Act 1981",
+    "bird nesting season",
+    "hedge cutting law UK",
+    "Tree Preservation Order",
+    "Cheshire",
+    "Chester",
+    "Wirral",
+    "North Wales",
+    "garden maintenance",
+    "property maintenance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cpagm.co.uk/",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cpagm.co.uk/guides/when-to-cut-hedges",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cpagm.co.uk/guides/hedge-cutting-cost",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cpagm.co.uk/guides/tree-removal-cost",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cpagm.co.uk/guides/gutter-cleaning-cost",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}
