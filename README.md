@@ -22,7 +22,7 @@ node scripts/check-season.mjs 10  # October (autumn gutter & hedge tasks)
 Under **Section 1 of the Wildlife and Countryside Act 1981** ([legislation.gov.uk](https://www.legislation.gov.uk/ukpga/1981/69/section/1)), it is an offence to intentionally take, damage or destroy the nest of any wild bird while it is in use or being built.
 
 - **Active nests are protected year-round**, regardless of calendar month.
-- **Peak UK bird-nesting season:** **March to August** ([RSPB hedge law guidance](https://www.rspb.org.uk/birds-and-wildlife/advice/gardening-for-wildlife/plants-for-wildlife/garden-hedges/hedge-law/)). Avoid heavy hedge reductions during these months, and check foliage carefully before any light maintenance trim.
+- **Peak UK bird-nesting season:** **March to August** ([RSPB wildlife gardening guidance](https://www.rspb.org.uk/helping-nature/what-you-can-do/activities)). Avoid heavy hedge reductions during these months, and check foliage carefully before any light maintenance trim.
 - **Species timing matters:** Conifers (such as Leylandii) should only be trimmed into green growth up to late August because they rarely regenerate from bare brown wood. Deciduous formal hedges (beech, hornbeam) hold winter foliage well after a late-August or September cut.
 
 ### Hedge Timing Summary (UK / North West)
@@ -45,12 +45,12 @@ Because properties around Chester sit on the England–Wales border, check the r
 - **England:** [GOV.UK Tree Preservation Orders and Conservation Areas](https://www.gov.uk/guidance/tree-preservation-orders-and-trees-in-conservation-areas) — formal consent required for TPO trees; 6 weeks' written notice required for most trees in conservation areas.
 - **Wales (Flintshire & Wrexham):** [GOV.WALES Planning permission for trees and hedges](https://www.gov.wales/planning-permission-trees-and-hedges) — TPO consent and 6-week conservation-area notice rules apply.
 
-### Local Council Tree Portals
+### Local Council Tree & Hedge Portals (Verified Official Links)
 
-- **Cheshire West and Chester Council:** [cheshirewestandchester.gov.uk/residents/planning-and-building-control/trees-and-hedges](https://www.cheshirewestandchester.gov.uk/residents/planning-and-building-control/trees-and-hedges)
-- **Wirral Council:** [wirral.gov.uk/planning-and-building/built-conservation/trees](https://www.wirral.gov.uk/planning-and-building/built-conservation/trees)
-- **Flintshire County Council:** [flintshire.gov.uk/en/Resident/Planning/Trees-and-hedges.aspx](https://www.flintshire.gov.uk/en/Resident/Planning/Trees-and-hedges.aspx)
-- **Wrexham County Borough Council:** [wrexham.gov.uk/service/trees-and-hedges](https://www.wrexham.gov.uk/service/trees-and-hedges)
+- **Cheshire West and Chester Council:** [Tree Preservation Orders (TPOs)](https://www.cheshirewestandchester.gov.uk/residents/highways/trees/tree-preservation-orders) · [Hedges maintenance & high hedges](https://www.cheshirewestandchester.gov.uk/residents/streets-and-open-spaces/hedges-maintenance)
+- **Wirral Council:** [Tree preservation](https://www.wirral.gov.uk/planning-and-building/tree-preservation)
+- **Flintshire County Council:** [Trees in Flintshire](https://www.flintshire.gov.uk/en/LeisureAndTourism/Countryside-and-Coast/Trees.aspx)
+- **Wrexham County Borough Council:** [Conservation areas](https://www.wrexham.gov.uk/service/conservation-areas) · [Planning and building control](https://www.wrexham.gov.uk/services/planning-and-building-control)
 
 ---
 

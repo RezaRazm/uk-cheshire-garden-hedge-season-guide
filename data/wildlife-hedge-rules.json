@@ -10,7 +10,7 @@
       "peakNestingMonths": [3, 4, 5, 6, 7, 8],
       "ruleSummary": "It is an offence to intentionally take, damage or destroy the nest of any wild bird while it is in use or being built. Active nests are protected throughout the year, with peak nesting activity in the UK between March and August.",
       "practicalCheck": "Inspect hedges and shrubs thoroughly before any trim. Delay heavy cut-backs until after August where possible, and stop immediately if an active nest is found.",
-      "rspbGuidanceUrl": "https://www.rspb.org.uk/birds-and-wildlife/advice/gardening-for-wildlife/plants-for-wildlife/garden-hedges/hedge-law/"
+      "rspbGuidanceUrl": "https://www.rspb.org.uk/helping-nature/what-you-can-do/activities"
     },
     "treeProtectionEngland": {
       "legislation": "Town and Country Planning Act 1990 (Tree Preservation Orders and Conservation Areas)",
@@ -29,22 +29,24 @@
     {
       "authority": "Cheshire West and Chester Council",
       "coverage": "Chester, Ellesmere Port, Northwich, Winsford, Frodsham, Neston, Tarporley",
-      "tpoPortal": "https://www.cheshirewestandchester.gov.uk/residents/planning-and-building-control/trees-and-hedges"
+      "tpoPortal": "https://www.cheshirewestandchester.gov.uk/residents/highways/trees/tree-preservation-orders",
+      "hedgesPortal": "https://www.cheshirewestandchester.gov.uk/residents/streets-and-open-spaces/hedges-maintenance"
     },
     {
       "authority": "Wirral Council",
       "coverage": "Birkenhead, Wallasey, Heswall, West Kirby, Bebington, Wirral peninsula",
-      "tpoPortal": "https://www.wirral.gov.uk/planning-and-building/built-conservation/trees"
+      "tpoPortal": "https://www.wirral.gov.uk/planning-and-building/tree-preservation"
     },
     {
       "authority": "Flintshire County Council",
       "coverage": "Mold, Buckley, Flint, Deeside, Connah's Quay, Hawarden",
-      "tpoPortal": "https://www.flintshire.gov.uk/en/Resident/Planning/Trees-and-hedges.aspx"
+      "tpoPortal": "https://www.flintshire.gov.uk/en/LeisureAndTourism/Countryside-and-Coast/Trees.aspx"
     },
     {
       "authority": "Wrexham County Borough Council",
       "coverage": "Wrexham and surrounding border villages",
-      "tpoPortal": "https://www.wrexham.gov.uk/service/trees-and-hedges"
+      "tpoPortal": "https://www.wrexham.gov.uk/service/conservation-areas",
+      "planningPortal": "https://www.wrexham.gov.uk/services/planning-and-building-control"
     }
   ],
   "hedgeSpecies": [
