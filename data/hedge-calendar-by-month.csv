@@ -1,0 +1,73 @@
+species,month_number,month,light_trim,heavier_cut_back,peak_bird_nesting
+Privet (Ligustrum),1,January,false,false,false
+Privet (Ligustrum),2,February,false,true,false
+Privet (Ligustrum),3,March,false,true,true
+Privet (Ligustrum),4,April,false,false,true
+Privet (Ligustrum),5,May,true,false,true
+Privet (Ligustrum),6,June,true,false,true
+Privet (Ligustrum),7,July,true,false,true
+Privet (Ligustrum),8,August,true,false,true
+Privet (Ligustrum),9,September,true,true,false
+Privet (Ligustrum),10,October,false,true,false
+Privet (Ligustrum),11,November,false,false,false
+Privet (Ligustrum),12,December,false,false,false
+Cherry Laurel (Prunus laurocerasus),1,January,false,false,false
+Cherry Laurel (Prunus laurocerasus),2,February,false,false,false
+Cherry Laurel (Prunus laurocerasus),3,March,false,true,true
+Cherry Laurel (Prunus laurocerasus),4,April,true,true,true
+Cherry Laurel (Prunus laurocerasus),5,May,true,false,true
+Cherry Laurel (Prunus laurocerasus),6,June,false,false,true
+Cherry Laurel (Prunus laurocerasus),7,July,false,false,true
+Cherry Laurel (Prunus laurocerasus),8,August,true,false,true
+Cherry Laurel (Prunus laurocerasus),9,September,true,false,false
+Cherry Laurel (Prunus laurocerasus),10,October,false,false,false
+Cherry Laurel (Prunus laurocerasus),11,November,false,false,false
+Cherry Laurel (Prunus laurocerasus),12,December,false,false,false
+Leylandii & Conifers (Cupressus x leylandii),1,January,false,false,false
+Leylandii & Conifers (Cupressus x leylandii),2,February,false,false,false
+Leylandii & Conifers (Cupressus x leylandii),3,March,false,false,true
+Leylandii & Conifers (Cupressus x leylandii),4,April,true,false,true
+Leylandii & Conifers (Cupressus x leylandii),5,May,true,false,true
+Leylandii & Conifers (Cupressus x leylandii),6,June,true,false,true
+Leylandii & Conifers (Cupressus x leylandii),7,July,true,false,true
+Leylandii & Conifers (Cupressus x leylandii),8,August,true,false,true
+Leylandii & Conifers (Cupressus x leylandii),9,September,false,false,false
+Leylandii & Conifers (Cupressus x leylandii),10,October,false,false,false
+Leylandii & Conifers (Cupressus x leylandii),11,November,false,false,false
+Leylandii & Conifers (Cupressus x leylandii),12,December,false,false,false
+Hawthorn & Native Mixed Hedgerows,1,January,true,true,false
+Hawthorn & Native Mixed Hedgerows,2,February,true,true,false
+Hawthorn & Native Mixed Hedgerows,3,March,false,false,true
+Hawthorn & Native Mixed Hedgerows,4,April,false,false,true
+Hawthorn & Native Mixed Hedgerows,5,May,false,false,true
+Hawthorn & Native Mixed Hedgerows,6,June,false,false,true
+Hawthorn & Native Mixed Hedgerows,7,July,false,false,true
+Hawthorn & Native Mixed Hedgerows,8,August,false,false,true
+Hawthorn & Native Mixed Hedgerows,9,September,true,false,false
+Hawthorn & Native Mixed Hedgerows,10,October,true,false,false
+Hawthorn & Native Mixed Hedgerows,11,November,true,true,false
+Hawthorn & Native Mixed Hedgerows,12,December,true,true,false
+Beech & Hornbeam (Fagus / Carpinus),1,January,false,true,false
+Beech & Hornbeam (Fagus / Carpinus),2,February,false,true,false
+Beech & Hornbeam (Fagus / Carpinus),3,March,false,false,true
+Beech & Hornbeam (Fagus / Carpinus),4,April,false,false,true
+Beech & Hornbeam (Fagus / Carpinus),5,May,false,false,true
+Beech & Hornbeam (Fagus / Carpinus),6,June,false,false,true
+Beech & Hornbeam (Fagus / Carpinus),7,July,false,false,true
+Beech & Hornbeam (Fagus / Carpinus),8,August,true,false,true
+Beech & Hornbeam (Fagus / Carpinus),9,September,true,false,false
+Beech & Hornbeam (Fagus / Carpinus),10,October,false,false,false
+Beech & Hornbeam (Fagus / Carpinus),11,November,false,true,false
+Beech & Hornbeam (Fagus / Carpinus),12,December,false,true,false
+Yew (Taxus baccata),1,January,false,false,false
+Yew (Taxus baccata),2,February,false,false,false
+Yew (Taxus baccata),3,March,false,true,true
+Yew (Taxus baccata),4,April,false,true,true
+Yew (Taxus baccata),5,May,false,false,true
+Yew (Taxus baccata),6,June,false,false,true
+Yew (Taxus baccata),7,July,false,false,true
+Yew (Taxus baccata),8,August,true,false,true
+Yew (Taxus baccata),9,September,true,false,false
+Yew (Taxus baccata),10,October,false,false,false
+Yew (Taxus baccata),11,November,false,false,false
+Yew (Taxus baccata),12,December,false,false,false

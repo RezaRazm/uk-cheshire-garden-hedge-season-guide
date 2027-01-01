@@ -17,6 +17,19 @@ node scripts/check-season.mjs 10  # October (autumn gutter & hedge tasks)
 
 ---
 
+## Printable Calendar, Slides & CSV
+
+![Month-by-month UK hedge trimming calendar with the March to August nesting season marked](printable/hedge-calendar-pin-1000x1500.png)
+
+- [A4 printable calendar (PDF)](printable/hedge-garden-calendar-a4.pdf)
+- [Six-slide deck (PDF)](printable/hedge-calendar-slides.pdf), with council tree-protection links
+- [`data/hedge-calendar-by-month.csv`](data/hedge-calendar-by-month.csv): 72 rows, one per hedge species and month
+- [`data/seasonal-tasks.csv`](data/seasonal-tasks.csv): 20 seasonal garden and exterior tasks
+
+Run `node scripts/build-csv.mjs` to rebuild the CSV files from the JSON.
+
+---
+
 ## 1. UK Statutory Wildlife & Hedge-Cutting Rules
 
 Under **Section 1 of the Wildlife and Countryside Act 1981** ([legislation.gov.uk](https://www.legislation.gov.uk/ukpga/1981/69/section/1)), it is an offence to intentionally take, damage or destroy the nest of any wild bird while it is in use or being built.
@@ -97,8 +110,12 @@ The checklists above pair with transparent, photo-led UK cost guides and real do
 .
 ├── data/
 │   ├── wildlife-hedge-rules.json          # Statutory UK bird-nesting, TPO & hedge-species rules
-│   └── cheshire-seasonal-maintenance.json # 4-season exterior maintenance calendar
+│   ├── cheshire-seasonal-maintenance.json # 4-season exterior maintenance calendar
+│   ├── hedge-calendar-by-month.csv        # Species by month, built from the JSON
+│   └── seasonal-tasks.csv                 # Seasonal tasks, built from the JSON
+├── printable/                             # A4 calendar, slide deck and share image
 ├── scripts/
+│   ├── build-csv.mjs                      # Rebuilds the CSV files
 │   └── check-season.mjs                   # Zero-dependency Node.js monthly checker CLI
 ├── LICENSE                                # MIT License
 └── README.md
