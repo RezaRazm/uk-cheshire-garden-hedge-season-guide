@@ -26,7 +26,7 @@ node scripts/check-season.mjs 10  # October (autumn gutter & hedge tasks)
 - [`data/hedge-calendar-by-month.csv`](data/hedge-calendar-by-month.csv): 72 rows, one per hedge species and month
 - [`data/seasonal-tasks.csv`](data/seasonal-tasks.csv): 20 seasonal garden and exterior tasks
 
-Run `node scripts/build-csv.mjs` to rebuild the CSV files from the JSON.
+Run `node scripts/build-csv.mjs` to rebuild these two CSV files from the JSON.
 
 ---
 
@@ -65,11 +65,29 @@ Because properties around Chester sit on the England–Wales border, check the r
 - **Flintshire County Council:** [Trees in Flintshire](https://www.flintshire.gov.uk/en/LeisureAndTourism/Countryside-and-Coast/Trees.aspx)
 - **Wrexham County Borough Council:** [Conservation areas](https://www.wrexham.gov.uk/service/conservation-areas) · [Planning and building control](https://www.wrexham.gov.uk/services/planning-and-building-control)
 
+### Conservation areas and council rules (checked 1 January 2027)
+
+- [`data/conservation-areas.csv`](data/conservation-areas.csv): 175 rows covering 176 conservation areas, with a council link for each
+
+| Council | Conservation areas listed |
+|---|---:|
+| Cheshire West and Chester | 95 |
+| Wirral | 26 |
+| Flintshire | 32 |
+| Wrexham | 23 |
+
+- [`data/council-tree-rules.csv`](data/council-tree-rules.csv): each council's tree order page, map and notice period
+- [Notes on sources and counts](data/TREE-RULES-README.md)
+
+Boundaries change, so check the council's own map before you cut a tree.
+
 ---
 
 ## 3. Four-Season Exterior Maintenance Checklist (Cheshire, Wirral & North Wales)
 
 Full structured data lives in [`data/cheshire-seasonal-maintenance.json`](data/cheshire-seasonal-maintenance.json).
+
+[`data/maintenance-schedule-by-month.csv`](data/maintenance-schedule-by-month.csv) marks 14 gutter, tree, garden and outside jobs for all 12 months. You can also [view it as an interactive chart](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/CheshireandNorthWalesGutterTreeandGardenMaintenanceSchedule2027/MaintenanceSchedule).
 
 - **Spring (Mar–May):** Post-winter gutter and downpipe clearance, ground-level roof tile & flashing check, driveway/patio washing, joint inspection for repointing, routine grass & border reset (with nesting checks before hedge cuts).
 - **Summer (Jun–Aug):** Light hedge trimming after active-nest checks, pure-water solar panel cleaning, dry-weather cobble/patio repointing and fence timber treatment, keeping brambles off paths.
@@ -97,10 +115,12 @@ The checklists above pair with transparent, photo-led UK cost guides and real do
 
 ---
 
-## 5. Companion Open-Data Deposit & Interactive Visualization
+## 5. Companion Open-Data Deposits & Interactive Charts
 
 - **Figshare Permanent Archival Deposit (DOI):** [doi.org/10.6084/m9.figshare.35510809](https://doi.org/10.6084/m9.figshare.35510809) ([Dataset page](https://figshare.com/articles/dataset/UK_and_Cheshire_Hedge-Cutting_and_Bird-Nesting_Season_Legal_Reference_Dataset_Wildlife_Countryside_Act_1981_/35510809))
+- **Figshare, second dataset (DOI):** [doi.org/10.6084/m9.figshare.35535340](https://doi.org/10.6084/m9.figshare.35535340): conservation areas, tree order rules and the month-by-month maintenance schedule
 - **Salesforce Tableau Public Interactive Calendar:** [UK & Cheshire Hedge-Cutting & Bird-Nesting Calendar 2026](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/UKandCheshireHedge-CuttingandBird-NestingSeasonLegalCalendar2026/Sheet1)
+- **Tableau Public maintenance schedule:** [Cheshire and North Wales Gutter, Tree and Garden Maintenance Schedule 2027](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/CheshireandNorthWalesGutterTreeandGardenMaintenanceSchedule2027/MaintenanceSchedule)
 
 ---
 
@@ -112,7 +132,11 @@ The checklists above pair with transparent, photo-led UK cost guides and real do
 │   ├── wildlife-hedge-rules.json          # Statutory UK bird-nesting, TPO & hedge-species rules
 │   ├── cheshire-seasonal-maintenance.json # 4-season exterior maintenance calendar
 │   ├── hedge-calendar-by-month.csv        # Species by month, built from the JSON
-│   └── seasonal-tasks.csv                 # Seasonal tasks, built from the JSON
+│   ├── seasonal-tasks.csv                 # Seasonal tasks, built from the JSON
+│   ├── conservation-areas.csv             # Conservation areas in four council areas
+│   ├── council-tree-rules.csv             # Tree order pages, maps and notice periods
+│   ├── maintenance-schedule-by-month.csv  # 14 jobs marked for all 12 months
+│   └── TREE-RULES-README.md               # Sources and counts for the three tables above
 ├── printable/                             # A4 calendar, slide deck and share image
 ├── scripts/
 │   ├── build-csv.mjs                      # Rebuilds the CSV files

@@ -1,0 +1,169 @@
+group,job_order,job,month_number,month,status,status_score,why,guide
+Gutters,1,"Clear gutters, trees nearby",1,January,Not the usual time,0,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",2,February,Not the usual time,0,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",3,March,Good time,2,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",4,April,Good time,2,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",5,May,Good time,2,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",6,June,Not the usual time,0,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",7,July,Not the usual time,0,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",8,August,Not the usual time,0,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",9,September,Not the usual time,0,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",10,October,Not the usual time,0,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",11,November,Good time,2,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,1,"Clear gutters, trees nearby",12,December,Good time,2,"Late autumn after leaf fall, then again in spring",https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",1,January,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",2,February,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",3,March,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",4,April,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",5,May,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",6,June,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",7,July,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",8,August,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",9,September,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",10,October,Not the usual time,0,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",11,November,Good time,2,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,2,"Clear gutters, no trees nearby",12,December,Good time,2,One clear in late autumn is usually enough,https://cpagm.co.uk/guides/how-often-should-gutters-be-cleaned
+Gutters,3,Check roofline from the ground,1,January,Good time,2,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,2,February,Good time,2,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,3,March,Good time,2,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,4,April,Good time,2,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,5,May,Good time,2,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,6,June,Not the usual time,0,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,7,July,Not the usual time,0,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,8,August,Not the usual time,0,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,9,September,Not the usual time,0,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,10,October,Not the usual time,0,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,11,November,Not the usual time,0,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Gutters,3,Check roofline from the ground,12,December,Good time,2,After storms. Never climb up to a wet or windy roof,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Trees,4,Prune most deciduous trees,1,January,Good time,2,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,2,February,Good time,2,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,3,March,"Right time, check for nests",1,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,4,April,"Right time, check for nests",1,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,5,May,Not the usual time,0,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,6,June,Not the usual time,0,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,7,July,Not the usual time,0,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,8,August,Not the usual time,0,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,9,September,Not the usual time,0,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,10,October,Not the usual time,0,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,11,November,Good time,2,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,4,Prune most deciduous trees,12,December,Good time,2,While dormant and leafless,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,1,January,Good time,2,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,2,February,Good time,2,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,3,March,Not the usual time,0,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,4,April,Not the usual time,0,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,5,May,Not the usual time,0,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,6,June,"Right time, check for nests",1,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,7,July,"Right time, check for nests",1,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,8,August,"Right time, check for nests",1,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,9,September,Not the usual time,0,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,10,October,Not the usual time,0,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,11,November,Good time,2,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,5,Prune apples and pears,12,December,Good time,2,"Main prune in winter, light summer prune for vigorous trees",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,1,January,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,2,February,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,3,March,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,4,April,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,5,May,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,6,June,"Right time, check for nests",1,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,7,July,"Right time, check for nests",1,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,8,August,"Right time, check for nests",1,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,9,September,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,10,October,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,11,November,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,6,Prune plums and cherries,12,December,Not the usual time,0,"Dry summer weather only, to avoid silver leaf disease",https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",1,January,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",2,February,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",3,March,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",4,April,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",5,May,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",6,June,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",7,July,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",8,August,"Right time, check for nests",1,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",9,September,Good time,2,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",10,October,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",11,November,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,7,"Prune birch, walnut and maple",12,December,Not the usual time,0,Late summer to early autumn. Cut in late winter they bleed sap,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,1,January,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,2,February,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,3,March,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,4,April,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,5,May,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,6,June,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,7,July,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,8,August,"Right time, check for nests",1,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,9,September,Good time,2,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,10,October,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,11,November,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,8,Prune oak,12,December,Not the usual time,0,Late summer to early autumn,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,1,January,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,2,February,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,3,March,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,4,April,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,5,May,"Right time, check for nests",1,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,6,June,"Right time, check for nests",1,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,7,July,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,8,August,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,9,September,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,10,October,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,11,November,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Trees,9,Prune spring-flowering trees,12,December,Not the usual time,0,Straight after the flowers fade,https://cpagm.co.uk/guides/when-to-prune-trees
+Garden,10,Regular grass cutting,1,January,Not the usual time,0,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,2,February,Not the usual time,0,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,3,March,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,4,April,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,5,May,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,6,June,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,7,July,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,8,August,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,9,September,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,10,October,Good time,2,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,11,November,Not the usual time,0,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,10,Regular grass cutting,12,December,Not the usual time,0,While the grass is growing,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,1,January,Not the usual time,0,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,2,February,Not the usual time,0,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,3,March,Good time,2,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,4,April,Good time,2,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,5,May,Good time,2,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,6,June,Not the usual time,0,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,7,July,Not the usual time,0,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,8,August,Not the usual time,0,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,9,September,Good time,2,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,10,October,Good time,2,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,11,November,Good time,2,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Garden,11,Treat moss on paths,12,December,Not the usual time,0,Before surfaces green over or turn slippery,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,1,January,Not the usual time,0,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,2,February,Not the usual time,0,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,3,March,Good time,2,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,4,April,Good time,2,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,5,May,Good time,2,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,6,June,Good time,2,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,7,July,Good time,2,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,8,August,Good time,2,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,9,September,Not the usual time,0,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,10,October,Not the usual time,0,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,11,November,Not the usual time,0,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,12,Wash patios and drives,12,December,Not the usual time,0,Choose reliably dry weather,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,1,January,Not the usual time,0,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,2,February,Not the usual time,0,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,3,March,Good time,2,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,4,April,Good time,2,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,5,May,Good time,2,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,6,June,Good time,2,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,7,July,Good time,2,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,8,August,Good time,2,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,9,September,Not the usual time,0,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,10,October,Not the usual time,0,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,11,November,Not the usual time,0,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,13,Treat fences and timber,12,December,Not the usual time,0,Choose a dry spell,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,1,January,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,2,February,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,3,March,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,4,April,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,5,May,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,6,June,Good time,2,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,7,July,Good time,2,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,8,August,Good time,2,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,9,September,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,10,October,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,11,November,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
+Outside,14,Clean solar panels,12,December,Not the usual time,0,Keeps output up in the brightest months,https://cpagm.co.uk/guides/seasonal-property-maintenance-checklist
