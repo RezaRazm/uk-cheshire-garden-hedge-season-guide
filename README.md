@@ -122,6 +122,7 @@ The checklists above pair with transparent, photo-led UK cost guides and real do
 - **Salesforce Tableau Public Interactive Calendar:** [UK & Cheshire Hedge-Cutting & Bird-Nesting Calendar 2026](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/UKandCheshireHedge-CuttingandBird-NestingSeasonLegalCalendar2026/Sheet1)
 - **Tableau Public maintenance schedule:** [Cheshire and North Wales Gutter, Tree and Garden Maintenance Schedule 2027](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/CheshireandNorthWalesGutterTreeandGardenMaintenanceSchedule2027/MaintenanceSchedule)
 - **Tableau Public nesting chart:** [Hedge Trimming and Bird Nesting Calendar 2027](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/HedgeTrimmingandBirdNestingCalendar2027/HedgeNestingCalendar), showing 15 hedge-nesting birds by month. Data: BTO Research Report 762 (England, 2011-21).
+- **Tableau Public tree rules chart:** [Cheshire, Wirral, Flintshire and Wrexham Tree Work Rules 2027](https://public.tableau.com/app/profile/chester.property.garden.maintenance/viz/CheshireWirralFlintshireandWrexhamTreeWorkRules2027/TreeWorkRules), showing 176 conservation areas and the notice each council needs. Built from [`data/conservation-areas.csv`](data/conservation-areas.csv) and [`data/council-tree-rules.csv`](data/council-tree-rules.csv).
 
 ---
 
